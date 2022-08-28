@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">चेहरा निदान</string>
+    <string name="btn_capquyen">अनुमति देना</string>
+    <string name="lb_need_Intenet">फेसडिया को काम करने के लिए इंटरनेट की आवश्यकता है!</string>
+    <string name="txt_chitiet">फेसडिया को काम करने के लिए निम्नलिखित अनुमतियों की आवश्यकता होती है: इंटरनेट कनेक्शन, स्टोरेज एक्सेस और कैमरा एक्सेस.\FaceDia को अनुमति देने के लिए नीचे "अनुमति देना" पर क्लिक करें!
+        \n<b>फेसडिया कैसे काम करता है:</b>\n- चरण 1: अपने चेहरे की तस्वीर प्राप्त करें\n- चरण 2: सर्वर पर छवि विश्लेषण\n- चरण 3: प्रसंस्करण और निदान परिणाम लौटाना.
+        \nमुंहासे वाली त्वचा के लिए सबसे सटीक परिणाम, अच्छी तरह से रोशनी वाले वातावरण में लिए गए. इसके अलावा, सुनिश्चित करें कि आपका कैमरा अच्छी गुणवत्ता का है. नकारात्मक पक्ष पर, बालों को कभी-कभी ब्लैकहेड्स के लिए गलत समझा जा सकता है.
+        \n<b>सुरक्षा और गोपनीयता नीति:</b>\nहम पहले उपयोगकर्ता की गोपनीयता रखते हैं। आपकी तस्वीरों को एन्क्रिप्ट किया जाएगा और गुमनाम रूप से विश्लेषण के लिए सर्वर पर भेजा जाएगा। उत्पाद की गुणवत्ता में सुधार के लिए डेटा को बरकरार रखा जाता है।. यदि आप हमारे विश्लेषण को बेहतर बनाने में हमारी सहायता करना चाहते हैं तो कृपया अपना त्वचा छवि डेटा ईमेल करें: sunstudio.dev@gmail.com\nआपकी जानकारी को गोपनीय रखा जाता है और इसका उपयोग केवल नैदानिक डेटा में सुधार के उद्देश्य से किया जाता है.
+    \n<b>ऐप के बारे में:</b> द्वारा विकसित और शोध किया गया Team DevGo Hackathon 2021 - BTEC FPT HCM\n- परियोजना के नेता: Nguyễn Trung Nhẫn\n- परियोजना के सदस्य:\n\t\t\t\t\t\t\t\t- Nguyễn Trung Nhẫn\n\t\t\t\t\t\t\t\t- Phạm Việt Đức\n\t\t\t\t\t\t\t\t- Nguyễn Quỳnh Nhung\nआप आधिकारिक रिलीज़ का उपयोग कर रहे हैं!\n</string>
+    <string name="step1">Bước 1:\nChọn nơi có ánh sáng tốt</string>
+    <string name="step2">Bước 2:\nĐể khuôn mặt vừa với khuôn hình</string>
+    <string name="step3">Bước 3:\nBấm "Chụp ảnh" để chẩn đoán</string>
+    <string name="step4">Bước 4:\nChờ và nhận kết quả!</string>
+    <string name="all_step">Bước 1:\nChọn nơi có ánh sáng tốt\n\nBước 2:\nĐiều chỉnh khuôn mặt vừa với khuôn hình\n\nBước 3:\nBấm "Chụp ảnh" để chẩn đoán\n\n\n\nLưu ý:\nỨng dụng chỉ hoạt động tốt với làn da bị mụn, còn hạn chế khi nhầm lẫn với tóc, chân tóc (mụn đầu đen).</string>
+    <string name="next">अगला</string>
+    <string name="guide">उपयोगकर्ता पुस्तिका</string>
+    <string name="guide_take">अपने चेहरे को फ्रेम में समायोजित करें</string>
+    <string name="understand">समझ में आ</string>
+    <string name="copyright">Copyright ©2021 SUN Studio</string>
+    <string name="devby">द्वारा विकसित करें Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">चेहरा पहचाना नहीं गया! \n कृपया पुन: प्रयास करें!</string>
+    <string name="wait_dia">निदान…कृपया प्रतीक्षा करें!</string>
+    <string name="wait_res">परिणाम लोड हो रहा है…कृपया प्रतीक्षा करें!</string>
+    <string name="diagnose">निदान</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">सेबम मुँहासे/रोकना छिद्र</string>
+    <string name="mundauden">ब्लैकहैड</string>
+    <string name="mundautrang">व्हाइटहेड्स</string>
+    <string name="mundinhrau">Papule</string>
+    <string name="munmu">Pustule</string>
+    <string name="munnotnang">सिस्टिक एक्ने नोड्यूल्स</string>
+    <string name="munthit">मिलिया</string>
+    <string name="muntrungca">ज़िट/मुँहासे</string>
+    <string name="khongxacdinh">अज्ञात</string>
+
+    <string name="vacoit">कुछ</string>
+    <string name="khanangcothem">संभावना</string>
+    <string name="thongtinungdung">ऐप के बारे में</string>
+    <string name="kqchandoan">निदान परिणाम</string>
+    <string name="cdchitiet">उच्च संभावना</string>
+    <string name="return_result">परिणामों पर वापस जाएं</string>
+    <string name="chandoanmoi">नया निदान</string>
+    <string name="newchandoan">नया डायग्नोस्टिक प्रारंभ करना…</string>
+    <string name="failloadcamera">आपके डिवाइस पर कैमरा नहीं खोल सकता!</string>
+    <string name="nocamera">आपके डिवाइस में कैमरा नहीं है, कुछ सुविधाएं काम नहीं करेंगी!</string>
+    <!--chi tiet mun-->>
+    <!--chi tiet mun-->>
+    <string name="ct_muncam"><![CDATA[<center><div class="vienden"><div class="hopchunhat">सेबम मुँहासे/रोकना छिद्र</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/muncam.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Puberty, hormonal changes</li>\n
+                                <li>Dead skin</li>\n
+                                <li>Excess oil</li>\n
+                                 <li>Dirty</li>\n
+                                 <li>Too much washing or exfoliating</li>\n
+                                 <li>Using the wrong beauty products</li>\n
+                                </ul>\n
+                                <hr>\n
+                               <h2>वसूली</h2>\n
+                                 <ol style=\"line-height: 1.6;\">\n
+                                 <li>Use a facial cleanser that cleans pores</li>\n
+                                 <li>Use a clay mask</li>\n
+                                 <li>Exfoliate</li>\n
+                                 <li>Review the ingredient lists of skincare and makeup products</li>\n
+                                 <li>Clean beauty tools regularly</li>\n
+                                 <li>Wash your face with a face brush and a face wash</li>\n
+                                 <li>Use a nose patch</li>\n
+                                 <li>Push out sebum fibers with facial steaming</li>\t\n
+                                </ol>]]></string>
+    <string name="ct_mundauden"><![CDATA[<center><div class="vienden"><div class="hopchunhat">ब्लैकहैड</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dauden.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\"><li>Skin is an oily skin type, because the \n
+                                developed sebaceous glands secrete \n
+                                lots of oil.</li>\n
+                                <li>Not drinking enough water</li>\n
+                                <li>Hair follicles are clogged with sebum \n
+                                or excess oil has not been cleaned.</li>\n
+                                <li>Using unknown cosmetics, \n
+                                do not remove makeup thoroughly after use. \n
+                                It can clog the holes in your skin\'s pores. \n
+                                <li>Unscientific lifestyle: hormonal imbalance due to stress, \n
+                                busyness, irregular eating and sleeping, photo \n
+                                effect of the menstrual cycle; \n
+                                you sweat a lot, the environment has high humidity \n
+                                and no one pays attention to careful skin hygiene,… </li>\n
+                                <li>Diet is not suitable \n
+                                case: frequent use of \n
+                                greasy food, spicy food \n
+                                hot or soft drinks,
+                                coffee, beer, wine,…</li></ul><hr>
+                                <h2>वसूली</h2>
+                                <ol style=\"line-height: 1.6;\">
+                                <li>Wash your face with a face brush</li>\n
+                                 <li>Cleanse every day</li>\n
+                                 <li>Always moisturize your skin</li>\n
+                                 <li>Drink a lot of water</li>\n
+                                 <li>Apply some skin care tips at home with nature and western medicine: eggs,…</li></ol><hr>]]></string>
+    <string name="ct_mundautrang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">व्हाइटहेड्स</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dautrang.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               \t<li>Dead cells on the skin are left for a long time, not removed</li>\n
+                                 \t<li>A lot of oil on the face</li>\n
+                                 \t<li>Dirty</li>\n
+                                 \t<li>Hormonal changes in the body</li>\n
+                                 \t<li>The use of certain drugs that increase hormones </li>\n
+                                 \t<li>Clean, careless skin</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               \t<li>Combining cleanser and ointment to eliminate this condition</li>\n
+                                 \t<li>Using products that contain benzoyl peroxide will help reduce the amount of oil in your pores. Salicylic acid will break down these whiteheads quickly</li>\n
+                                 \t<li>Exfoliate</li>\n
+                                 \t<li>Choose oil-free body lotions</li>\n
+                                 \t<li>Bathe and wash your hair regularly. Besides, it is necessary to take care of the skin on a daily basis and be very careful.</li>\n</ol>]]></string>
+    <string name="ct_mundinhrau"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Papule</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dinhrau.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+\t<li>Due to infected skin: it may be during shaving, lip tattooing, squeezing acne, … accidentally contacting dirty instruments that cause infection (anaerobic bacteria, streptococci, staphylococcus). bridge,…) at an open wound</li>\n                                </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               \t<li>Acne in the red and swollen stage: at this stage, you use iodine tincture with a concentration of 1-3% on the swollen wound, it should be repeated 3-4 times a day. Besides, use more special creams to prevent and reduce the growth of beard acne</li>\n
+                                \t<li>Acne in the festering stage: if the acne is small and light, you leave it on until the acne is ripe and it will burst on its own. Then use medical cotton and clean tools to clean the pus and nailheads out. Do not arbitrarily squeeze pimples with dirty hands because it can cause mouth twitching in areas with many nerves such as around the mouth and nose.</li>\n
+                                \t<li>Acne in the stage of scarring: at this time, the acne has been removed but still leaves bad scars on the face. To regain the aesthetics of your skin, you can use cosmetics to treat bruises.</li>\n</ol>]]></string>
+    <string name="ct_munmu"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Pustule</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munmu.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                    <li>The appearance of acne, causing stiffness and pain.</li>\n
+                                 <li>Irrational diet, environmental impact</li>\n
+                                 <li>Hormonal changes, stress, stress</li>\n
+                                 <li>Using stimulants, not cleaning the face thoroughly</li>\n
+                                 <li>The body secretes a lot of sebum, leading to clogging of pores and gradually forming acne spots.</li>\n     \n
+                                </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Use green tea leaves</li>\n
+                                 <li>Use garlic.</li>\n
+                                 <li>Use lemon.</li>\n
+                                 <li>Use honey</li>\n
+                                 <li>Use aloe vera</li>\n
+                                 <li>Limit sweets</li>\n
+                                 <li>Limit fast food, processed food</li>\n
+                                 <li>Avoid eating allergenic foods</li>\n
+                                </ol>]]></string>
+    <string name="ct_munnotnang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">सिस्टिक एक्ने नोड्यूल्स</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munboc.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               <li>Inflammation of the hair follicle is broken, the infection spreads deep into the dermis of the skin.</li>\n
+                                 <li>Hormonal changes from within the body</li>\n
+                                 <li>Abusing cosmetics, using the wrong way and not removing makeup thoroughly after applying makeup is also a cause of clogged pores.</li>\n
+                                 <li>The habit of squeezing pimples at home and everywhere </li>\n
+                                 <li>The skin is contaminated with corticosteroids, an ingredient that can be found in some poor quality cosmetics or acne medications.</li>\n
+                                 <li>Irregular diet</li>\n
+                                 <li>Contaminated environment</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Go to dermatology facilities to get advice from a specialist</li>\n
+                                 <li>Using antibiotics in combination with suitable acne preparations such as: retinol-containing cleansers, special acne creams, ..</li>\n </ol>]]></string>
+    <string name="ct_munthit"><![CDATA[<center><div class="vienden"><div class="hopchunhat">मिलिया</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munthit.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               <li>Disorder of sebum secretion of sweat glands.</li>\n
+                                 <li>Clog pores</li>\n
+                                 <li>Oily skin, sweat a lot.</li>\n
+                                 <li>Ultraviolet rays, electromagnetic waves</li>\n
+                                 <li>Irrational nutrition: Loading a lot of greasy food, fast food, hot spicy food,…</li>\n
+                                 <li>Stress, stress, lack of sleep</li>\n
+                                 <li>Aging skin, poor resistance</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Apply cream for acne </li>\n
+                                 <li>Removal of milia (should go to a dermatology)</li>\n
+                                 <li>Invasive treatment</li>\n
+                                </ol>]]></string>
+    <string name="ct_muntrungca"><![CDATA[<center><div class="vienden"><div class="hopchunhat">़िट/मुँहासे</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/trungca.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(कलाकृति)</p></center> <hr>\n
+                                <h2>वजह</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Excess oil production, clogging hair follicles</li>\n
+                                 <li>The hair follicle is clogged with dead skin cells and oil</li>\n
+                                 <li>Bacteria cause inflammation of skin lesions</li>\n
+                                 <li>Overactivity of androgens, increased sebum production more than the skin needs
+                                 <li>Smoking - can contribute to acne in older adults.</li>\n </ul>\n
+                                <hr>\n
+                                <h2>वसूली</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                        <li>Go to a consulting dermatology facility to apply medication or other measures</li>\n
+                        </ol>]]></string>
+    <string name="about_app_web"><![CDATA[ <p>FaceDia - मुँहासे त्वचा का निदान</p><p>FaceDia मुंहासे वाली त्वचा पर मुँहासे के प्रकारों का निदान, विश्लेषण और पहचान करने में मदद करता है और उपयोगकर्ताओं के लिए समाधान प्रस्तावित करता है।</p>\n
+                                 <hr>
+                                 <h2>सुरक्षा और गोपनीयता</h2>
+                                 <div class="candeuzz">हम पहले उपयोगकर्ता की गोपनीयता रखते हैं। आपकी तस्वीरों को एन्क्रिप्ट किया जाएगा और विश्लेषण के लिए सर्वर पर गुमनाम रूप से भेजा जाएगा, उत्पाद की गुणवत्ता में सुधार के लिए डेटा को बरकरार रखा जाता है। आपकी जानकारी गोपनीय है और इसका उपयोग केवल नैदानिक डेटा में सुधार के उद्देश्य से किया जाता है। अंत में, सन स्टूडियो फेसडिया एप्लिकेशन को स्थापित करने और उपयोग करने के लिए आपको धन्यवाद देना चाहता है!</div>
+                                 <hr>\n
+                               <h2>लेखक के बारे में</h2>\n
+                                 <p>परियोजना के निरंतर विकास के लिए जिम्मेदार \n<b>Nguyễn Trung Nhẫn</b></p>\n
+                                  <hr>\n
+                               <h4>Play Store पर सन स्टूडियो द्वारा प्रकाशित</h5>\n
+                                </div>
+                                <button onClick=\"nextTo(8)\" class=\"bacbb\">परिणामों पर वापस जाएं</button></div>"]]></string>
+    <string name="ttungdung">आवेदन की जानकारी</string>
+    <string name="empty_cs_img">आपने अभी तक किसी भी फ़ोटो का चयन नहीं किया है!</string>
+    <string name="loithuvien">गैलरी से फ़ोटो का चयन करने में त्रुटि हुई!</string>
+    <string name="spanear">आस-पास स्पा</string>
+    <string name="lbnotsuppotavt">आपके द्वारा अभी-अभी चुनी गई/खीची गई फ़ोटो प्रदर्शित नहीं की जा सकती। आपका Android संस्करण इस पुस्तकालय का समर्थन नहीं करता है!</string>
+    <string name="lb_err_rq">सर्वर व्यस्त हो सकता है या रखरखाव के अधीन हो सकता है। बाद में पुन: प्रयास करें!</string>
+    <string name="lb_err_xoaycamera">एक त्रुटि हुई, कैमरा घुमाने का आपका अनुरोध पूरा नहीं किया जा सकता!</string>
+    <!--New feature -  Check Acne-->
+    <string name="lb_have_acne">मुंहासा</string>
+    <string name="lb_checkhave_acne">नैदानिक ​​परिणाम बताते हैं कि आपके चेहरे पर मुंहासे हैं। विस्तृत निदान देखने के लिए नीचे स्क्रॉल करें।</string>
+    <string name="lb_no_acne">कोई मुँहासे नहीं</string>
+    <string name="lb_checkno_acne">नैदानिक ​​परिणाम बताते हैं कि आपको मुँहासे नहीं हैं। हालाँकि, आप अभी भी नीचे दिए गए परिणामों का उल्लेख कर सकते हैं।</string>
+    <string name="lb_ana_details">विस्तृत निदान:</string>
+    <string name="lb_view_details">युक्ति: विवरण के लिए (?) क्लिक करें</string>
+    <string name="lb_wait_checkacne">मुँहासे का निदान…</string>
+    <string name="lb_back_exit">बाहर निकलने के लिए फिर से दबाएं</string>
+
+    <string name="lb_rate_app">दर आवेदन</string>
+    <string name="lb_only_ref">नोट: ये परिणाम केवल संदर्भ के लिए हैं।</string>
+
+    <string name="cannotcheckface">निदान जारी रखें, चेहरे की पहचान छोड़ें</string>
+    <string name="minversiontopaht">इस सुविधा का उपयोग करने के लिए आपका Android 8.0 Oreo या बाद का संस्करण होना चाहिए!</string>
+
+    <string name="lb_image_not_brightness">फोटो पर्याप्त उज्ज्वल नहीं है!</string>
+    <string name="lb_image_brightness">फोटो बहुत उज्ज्वल है!</string>
+    <string name="msg_image_not_brightness">फोटो पर्याप्त उज्ज्वल नहीं है। कृपया अच्छी रोशनी वाली जगह चुनें और फिर से कोशिश करें!</string>
+    <string name="msg_image_brightness">फोटो बहुत ज्यादा चमकदार है। कृपया पर्याप्त रोशनी वाला स्थान चुनें और पुनः प्रयास करें!</string>
+</resources>

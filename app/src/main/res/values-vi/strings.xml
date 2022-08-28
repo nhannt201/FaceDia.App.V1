@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">Chẩn Đoán Khuôn Mặt</string>
+    <string name="btn_capquyen">Cho phép</string>
+    <string name="lb_need_Intenet">Không có Internet, FaceDia cần Internet để hoạt động!</string>
+    <string name="txt_chitiet">FaceDia cần các quyền sau để hoạt động: Kết nối Internet, truy cập bộ nhớ và truy cập Camera.\nBấm vào <b>"Cho phép"</b> bên dưới để cấp quyền cho FaceDia!
+        \n<b>Cách thức FaceDia hoạt động:</b>\n- Bước 1: Lấy hình ảnh khuôn mặt của bạn\n- Bước 2: Phân tích hình ảnh trên máy chủ\n- Bước 3: Xử lý và trả kết quả chẩn đoán.
+        \nKết quả chính xác nhất với làn da bị mụn, chụp ở môi trường có ánh sáng tốt, và chụp rõ khuôn mặt. Hơn nữa phải đảm bảo Camera của bạn có chất lượng tốt. Nhược điểm, đôi khi tóc có thể bị nhầm lẫn thành mụn đầu đen.
+        \n<b>Chính sách bảo mật và quyền riêng tư:</b>\nChúng tôi đặt quyền riêng tư của người dùng lên hàng đầu. Ảnh của bạn sẽ được mã hóa và gửi ẩn danh đến máy chủ để phân tích, các dữ liệu được giữ lại để cải thiện chất lượng sản phẩm. Nếu bạn muốn giúp chúng tôi cải thiện kết quả phân tích hãy gửi dữ liệu ảnh về làn da của bạn về địa chỉ email: sunstudio.dev@gmail.com\nThông tin của bạn được bảo mật và chỉ dùng cho mục đích cải thiện dữ liệu chẩn đoán. \nCuối cùng, SUN Studio trân trọng cảm ơn bạn đã cài đặt và sử dụng ứng dụng FaceDia!
+    </string>
+    <string name="step1">Bước 1:\nChọn nơi có ánh sáng tốt</string>
+    <string name="step2">Bước 2:\nĐể khuôn mặt vừa với khuôn hình</string>
+    <string name="step3">Bước 3:\nBấm "Chụp ảnh" để chẩn đoán</string>
+    <string name="step4">Bước 4:\nChờ và nhận kết quả!</string>
+    <string name="all_step">Bước 1:\nChọn nơi có ánh sáng tốt\n\nBước 2:\nĐiều chỉnh khuôn mặt vừa với khuôn hình\n\nBước 3:\nBấm "Chụp ảnh" để chẩn đoán\n\n\n\nLưu ý:\nỨng dụng chỉ hoạt động tốt với làn da bị mụn, còn hạn chế khi nhầm lẫn với tóc, chân tóc (mụn đầu đen).</string>
+    <string name="next">Tiếp theo</string>
+    <string name="guide">Hướng dẫn sử dụng</string>
+    <string name="guide_take">Điều chỉnh khuôn mặt của bạn vào trong khuôn hình</string>
+    <string name="understand">Đã hiểu</string>
+    <string name="copyright">Copyright ©2021 SUN Studio</string>
+    <string name="devby">Develop by Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">Không nhận diện được khuôn mặt!\nVui lòng thử lại!</string>
+    <string name="wait_dia">Đang chẩn đoán…Xin chờ!</string>
+    <string name="wait_res">Đang tải kết quả…Xin chờ!</string>
+    <string name="diagnose">Chẩn đoán</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">Mụn Cám, Mụn Bã Nhờn</string>
+    <string name="mundauden">Mụn Đầu Đen</string>
+    <string name="mundautrang">Mụn Đầu Trắng</string>
+    <string name="mundinhrau">Mụn Đinh Râu, Đầu Đinh</string>
+    <string name="munmu">Mụn Mủ</string>
+    <string name="munnotnang">Mụn Nốt Nang, Mụn Bọc</string>
+    <string name="munthit">Mụn Thịt</string>
+    <string name="muntrungca">Mụn Trứng Cá</string>
+    <string name="khongxacdinh">Không xác định</string>
+
+    <string name="khanangcothem">Khả năng có thêm</string>
+    <string name="thongtinungdung">Thông tin ứng dụng</string>
+    <string name="kqchandoan">Kết quả chẩn đoán</string>
+    <string name="cdchitiet">Khả năng cao</string>
+    <string name="return_result">Quay lại kết quả</string>
+    <string name="vacoit">Và có ít</string>
+    <string name="chandoanmoi">Chẩn đoán mới</string>
+    <string name="newchandoan">Đang tạo chẩn đoán mới…</string>
+    <string name="nocamera">Thiết bị của bạn không có Camera, một số tính năng sẽ không hoạt động!</string>
+    <string name="failloadcamera">Không thể mở Camera trên thiết bị của bạn!</string>
+    <!--chi tiet mun-->>
+    <string name="ct_muncam"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn cám, mụn bã nhờn</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/muncam.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Tuổi dậy thì̀, biến đổi các hormone</li>\n
+                                <li>Da chết</li>\n
+                                <li>Dầu thừa</li>\n
+                                <li>Bụi bẩn</li>\n
+                                <li>Rửa mặt hoặc tẩy tế bào chết quá nhiều</li>\n
+                                <li>Sử dụng sai sản phẩm làm đẹp</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                <li>Sử dụng sữa rửa mặt có chức năng làm sạch lỗ chân lông</li>\n
+                                <li>Sử dụng mặt nạ đất sét</li>\n
+                                <li>Tẩy tế bào chết</li>\n
+                                <li>Xem lại bảng thành phần sản phẩm dưỡng da và makeup</li>\n
+                                <li>Vệ sinh dụng cụ làm đẹp thường xuyên</li>\n
+                                <li>Rửa mặt bằng cọ rửa mặt, máy rửa mặt</li>\n
+                                <li>Sử dụng miếng dán lột mũi</li>\n
+                                <li>Đẩy các sợi bã nhờn ra nhờ biện pháp xông mặt</li>\t\n
+                                </ol>]]></string>
+    <string name="ct_mundauden"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn Đầu Đen</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dauden.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+    <h2>Nguyên nhân</h2>
+                                <ul style=\"line-height: 1.6;\"><li>Da thuộc loại da dầu, do các  \n
+                                tuyến bã nhờn phát triển tiết ra  \n
+                                nhiều dầu.</li>\n
+                                <li>Không uống đủ nước</li>\n
+                                <li>Nang lông bị tắc bởi các chất bã  \n
+                                nhờn dư thừa chưa làm sạch hết.</li>\n
+                                <li>Sử dụng mỹ phẩm không rõ  \n
+                                nguồn gốc, không tẩy trang kĩ sau  \n
+                                khi sử dụng có thể làm tắc các lỗ \n
+                                chân lông ở da.</li>\n
+                                <li>Lối sống không khoa học: mất cân  bằng nội tiết do căng thẳng, bận  \n
+                                rộn, ăn ngủ không điều độ, ảnh  \n
+                                hưởng của chu kỳ kinh nguyệt;  \n
+                                tiết mồ hôi nhiều, môi trường  \n
+                                sống ô nhiễm, độ ẩm cao; không  \n
+                                chú ý vệ sinh da cẩn thận,… </li>\n
+                                <li>Chế độ ăn uống không phù  \n
+                                hợp: việc thường xuyên sử dụng  \n
+                                thức ăn nhiều dầu mỡ, đồ cay  \n
+                                nóng hoặc uống nước ngọt, cà  \n
+                                phê, bia, rượu,…</li></ul><hr>
+                                <h2>Khắc phục</h2>
+                                <ol style=\"line-height: 1.6;\">
+                                <li>Rửa mặt kết hợp cọ rửa mặt</li>\n
+                                <li>Tẩy trang sạch sẽ mỗi ngày</li>\n
+                                <li>Luôn dưỡng ẩm làn da</li>\n
+                                <li>Uống nước nhiều</li>\n
+                                <li>Áp dụng một số mẹo chăm sóc  da tại nhà bằng thiên nhiên và thuốc tây: trứng gà,….</li>
+                                </ol><hr>]]></string>
+    <string name="ct_mundautrang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn đầu trắng</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dautrang.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                \t<li>Tế bào chết trên da để lâu ngày, không được tẩy đi</li>\n
+                                \t<li>Lượng dầu trên da mặt tiết ra nhiều</li>\n
+                                \t<li>Bụi bẩn</li>\n
+                                \t<li>Cơ thể bị thay đổi nội tiết tố</li>\n
+                                \t<li>Việc sử dụng một số loại thuốc khiến hoocmon tăng lên </li>\n
+                                \t<li>Vệ sinh, chăm sóc da không cẩn thận</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                \t<li>Kết hợp sử dụng sữa rửa mặt và thuốc mỡ để loại bỏ tình trạng này</li>\n
+                                \t<li>Dùng các sản phẩm có chứa lượng benzoyl peroxide sẽ giúp cho lượng dầu trong lỗ chân lông của bạn giảm đi. Thành phần axit salicylic sẽ phá vỡ các mụn đầu trắng này một cách nhanh chóng</li>\n
+                                \t<li>Tẩy tế bào chết</li>\n
+                                \t<li>Lựa chọn các loại sữa dưỡng thể không dầu</li>\n
+                                \t<li>Tắm, gội đầu thường xuyên. Bên cạnh đó thì cần phải chăm sóc da mặt hằng ngày và thật cẩn thận.</li>\n
+                                </ol>]]></string>
+    <string name="ct_mundinhrau"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn đinh râu, đầu đinh</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dinhrau.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                \t<li>Do vùng da bị nhiễm trùng: có thể trong quá trình cạo râu, xăm môi, nặn mụn trứng cá,… vô tình tiếp xúc với dụng cụ bẩn gây nhiễm trùng (vi khuẩn kỵ khí, liên cầu, tụ cầu,…) tại vết thương hở</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                \t<li>Mụn ở giai đoạn sưng đỏ: ở giai đoạn này bạn dùng cồn i-ốt nồng độ 1 - 3% chấm lên vết thương bị sưng, cần lặp lại mỗi ngày tầm 3 - 4 lần. Bên cạnh đó sử dụng thêm các loại kem đặc trị để ngăn chặn và giảm nhẹ sự phát triển của mụn đinh râu</li>\n
+                                \t<li>Mụn ở giai đoạn mưng mủ: nếu mụn nhỏ và nhẹ thì bạn để nguyên đến khi mụn chín sẽ tự vỡ. Sau đó dùng bông y tế và các dụng cụ sạch để vệ sinh mủ và mụn đầu đinh ra khỏi. Không được phép tự ý nặn mụn bằng tay đang bẩn vì có thể gây nên co giật méo miệng ở khu vực có nhiều dây thần kinh như quanh miệng và mũi.</li>\n
+                                \t<li>Mụn ở giai đoạn thành sẹo: lúc này mụn đã được loại bỏ thế nhưng vẫn để lại vết thâm sẹo xấu trên da mặt. Để lấy lại sự thẩm mỹ cho làn da bạn có thể sử dụng các loại mỹ phẩm điều trị vết thâm.</li>\n
+                                </ol>]]></string>
+    <string name="ct_munmu"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn mủ</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munmu.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Sự biến tướng của mụn trứng cá, gây cứng và đau.</li>\n
+                                <li>Chế độ ăn uống không hợp lý, tác động của môi trường</li>\n
+                                <li>Thay đổi nội tiết tố, căng thẳng, stress</li>\n
+                                <li>Sử dụng các chất kích thích, không vệ sinh da mặt kỹ càng</li>\n
+                                <li>Cơ thể tiết ra nhiều chất bã nhờn dẫn đến tình trạng tắt nghẽn lỗ chân lông và dần dần hình thành lên những đóm mụn.</li>\n
+                                \n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                <li>Dùng lá trà xanh</li>\n
+                                <li>Dùng tỏi.</li>\n
+                                <li>Dùng chanh.</li>\n
+                                <li>Dùng mật ong</li>\n
+                                <li>Dùng nha đam</li>\n
+                                <li>Hạn chế ăn đồ ngọt</li>\n
+                                <li>Hạn chế ăn thức ăn nhanh, thức ăn chế biến sẵn</li>\n
+                                <li>Tránh ăn thực phẩm gây dị ứng</li>\n
+                                </ol>]]></string>
+    <string name="ct_munnotnang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn nốt nang, mụn bọc</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munboc.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Viêm nang lông bị vỡ, phần nhiễm trùng lan sâu đến tầng trung bì của da.</li>\n
+                                <li>Sự thay đổi nội tiết tố từ bên trong cơ thể</li>\n
+                                <li>Việc lạm dụng mỹ phẩm, sử dụng sai cách và không tẩy trang kỹ sau khi trang điểm cũng là một nguyên nhân gây nên tình trạng bít lỗ chân lông.</li>\n
+                                <li>Thói quen nặn mụn ở nhà và mọi lúc mọi nơi </li>\n
+                                <li>Da bị nhiễm corticoid, thành phần có thể có trong một số mỹ phẩm kém chất lượng hoặc thuốc trị mụn.</li>\n
+                                <li>Chế độ ăn uống không đều</li>\n
+                                <li>Môi trường ô nhiễm</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                <li>Tìm đến các cơ sở da liễu để nhận được lời khuyên từ bác sĩ chuyên khoa</li>\n
+                                <li>Sử dụng thuốc kháng sinh kết hợp với các chế phẩm trị mụn phù hợp như: sữa rửa mặt chứa retinol, các loại kem trị mụn đặc trị,..</li>\n
+                                </ol>]]></string>
+    <string name="ct_munthit"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn thịt</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munthit.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Rối loạn bài tiết nhờn của tuyến mồ hôi.</li>\n
+                                <li>Tắc nghẽn lỗ chân lông</li>\n
+                                <li>Da dầu, đổ nhiều mồ hôi.</li>\n
+                                <li>Tia cực tím, sóng điện từ</li>\n
+                                <li>Chế độ dinh dưỡng bất hợp lý: Nạp nhiều đồ dầu mỡ, thức ăn nhanh, đồ cay nóng,…</li>\n
+                                <li>Stress, căng thẳng, thiếu ngủ</li>\n
+                                <li>Da bị lão hóa, sức đề kháng kém</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                <li>Bôi kem thuốc trị mụn thịt </li>\n
+                                <li>Cắt bỏ mụn thịt (nên đi đến da liễu)</li>\n
+                                <li>Điều trị xâm lấn</li>\n
+                                </ol>]]></string>
+    <string name="ct_muntrungca"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Mụn trứng cá</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/trungca.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Ảnh minh họa)</p></center> <hr>\n
+                                <h2>Nguyên nhân</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Sản xuất dầu dư thừa, làm tắc nghẽn nang lông</li>\n
+                                <li>Nang lông bị tắc bởi tế bào da chết và dầu</li>\n
+                                <li>Vi khuẩn gây viêm nhiễm tổn thương trên da</li>\n
+                                <li>Hoạt động quá mức của hormone androgen, tăng tiết chất nhờn hơn so với nhu cầu của da.</li>\n
+                                <li>Hút thuốc - có thể góp phần gây ra mụn trứng cá ở người lớn tuổi.</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Khắc phục</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                                <li>Đi đến cơ sở da liễu tư vấn để bôi thuốc hoặc các biện pháp khác</li>\n
+                                </ol>]]></string>
+    <string name="about_app_web"><![CDATA[ <p>FaceDia - Chẩn đoán da mụn</p><p>Ứng dụng giúp chẩn đoán, phân tích và nhận dạng các loại mụn có trên da mụn và đề xuất các giải pháp cho người dùng.</p>\n
+                                <hr>
+                                <h2>Bảo mật & Quyền riêng tư</h2>
+                                <div class="candeuzz">Chúng tôi đặt quyền riêng tư của người dùng lên hàng đầu. Ảnh của bạn sẽ được mã hóa và gửi ẩn danh đến máy chủ để phân tích, các dữ liệu được giữ lại để cải thiện chất lượng sản phẩm. Thông tin của bạn được bảo mật và chỉ dùng cho mục đích cải thiện dữ liệu chẩn đoán. \nCuối cùng, SUN Studio trân trọng cảm ơn bạn đã cài đặt và sử dụng ứng dụng FaceDia!</div>
+                                <hr>\n
+                                <h2>Thông tin tác giả</h2>\n
+                                <p>Phát triển bởi<b> Nguyễn Trung Nhẫn</b></p>\n
+                                <hr>\n
+                                <h4>Phát hành bởi SUN Studio trên CH Play</h4>\n
+                                </div>
+                                <button onClick=\"nextTo(8)\" class=\"bacbb\">Quay lại kết quả</button></div>"]]></string>
+    <string name="ttungdung">Thông tin ứng dụng</string>
+    <string name="empty_cs_img">Bạn chưa chọn ảnh nào!</string>
+    <string name="loithuvien">Có lỗi xảy ra chọn ảnh từ thư viện!</string>
+    <string name="spanear">Spa gần đây</string>
+    <string name="lbnotsuppotavt">Không thể hiển thị ảnh bạn vừa chọn/chụp. Phiên bản Android của bạn không hỗ trợ thư viện này!</string>
+    <string name="lb_err_rq">Máy chủ có thể đang bận hoặc đang bảo trì. Vui lòng thử lại sau!</string>
+    <string name="lb_err_xoaycamera">Có lỗi xảy ra, không thể thực hiện yêu cầu xoay camera của bạn!</string>
+    <!--New feature -  Check Acne-->
+    <string name="lb_have_acne">Có Mụn</string>
+    <string name="lb_checkhave_acne">Kết quả chẩn đoán cho thấy mặt bạn đang có mụn. Kéo xuống để xem chẩn đoán chi tiết.</string>
+    <string name="lb_no_acne">Không Có Mụn</string>
+    <string name="lb_checkno_acne">Kết quả chẩn đoán cho thấy bạn không có mụn. Tuy nhiên bạn vẫn có thể tham khảo các kết quả phía dưới.</string>
+    <string name="lb_ana_details">Chẩn đoán chi tiết</string>
+    <string name="lb_view_details">Mẹo: Click vào (?) để xem chi tiết</string>
+    <string name="lb_wait_checkacne">Đang chẩn đoán mụn…</string>
+    <string name="lb_back_exit">Bấm "back" lần nữa để thoát ứng dụng</string>
+    <!--New tring-->
+    <string name="lb_rate_app">Đánh giá ứng dụng</string>
+    <string name="lb_only_ref">Lưu ý: Các kết quả chẩn đoán chỉ mang tính chất tham khảo</string>
+    <!--Check value-->
+    <string name="cannotcheckface">Tiếp tục chẩn đoán, bỏ qua nhận dạng khuôn mặt</string>
+    <string name="minversiontopaht">Bạn cần sử dụng Android 8.0 Oreo trở lên để sử dụng tính năng này!</string>
+    <string name="lb_image_not_brightness">Ảnh chụp không đủ sáng!</string>
+    <string name="lb_image_brightness">Ảnh chụp quá sáng!</string>
+    <string name="msg_image_not_brightness">Ảnh chụp không đủ sáng. Vui lòng chọn nơi đủ sáng và thử lại!</string>
+    <string name="msg_image_brightness">Ảnh chụp quá sáng. Vui lòng chọn nơi có ánh sáng vừa đủ và thử lại!</string>
+</resources>

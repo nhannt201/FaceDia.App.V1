@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FaceDia</string>
+    <string name="detail_name">Face Diagnose</string>
+    <string name="btn_capquyen">Allow</string>
+    <string name="lb_need_Intenet">FaceDia requires Internet to work!</string>
+    <string name="txt_chitiet">FaceDia requires the following permissions to work: Internet connection, storage access, and Camera access.\nClick on <b>"Allow"</b> below to allow FaceDia!
+        \n<b>How FaceDia works:</b>\n- Step 1: Get a picture of your face\n- Step 2: Image analysis on the server\n- Step 3: Processing and returning diagnosis results.
+        \nThe most accurate results for acne-prone skin, taken in well-lit environments. Furthermore, make sure your camera is of good quality. On the downside, hair can sometimes be mistaken for blackheads.
+        \n<b>Security and Privacy Policy:</b>\nWe put user privacy first. Your photos will be encrypted and sent anonymously to the server for analysis. The data is retained to improve product quality. If you would like to help us improve our analysis please email your skin image data: sunstudio.dev@gmail.com\nYour information is kept confidential and is only used for the purpose of improving diagnostic data.
+    \n<b>About app:</b> Developed and researched by Team DevGo Hackathon 2021 - BTEC FPT HCM\n- Project leader: Nguyễn Trung Nhẫn\n- Project members:\n\t\t\t\t\t\t\t\t- Nguyễn Trung Nhẫn\n\t\t\t\t\t\t\t\t- Phạm Việt Đức\n\t\t\t\t\t\t\t\t- Nguyễn Quỳnh Nhung\nYou\'re using the official release!\n\n*Note: When you agree to grant the above permissions, you also agree to allow the application to display ads on the product.</string>
+    <string name="step1">Step 1:\nChoose a well-lit place</string>
+    <string name="step2">Step 2:\nĐể khuôn mặt vừa với khuôn hình</string>
+    <string name="step3">Step 3:\nBấm "Chụp ảnh" để chẩn đoán</string>
+    <string name="step4">Step 4:\nChờ và nhận kết quả!</string>
+    <string name="all_step">Bước 1:\nChọn nơi có ánh sáng tốt\n\nBước 2:\nĐiều chỉnh khuôn mặt vừa với khuôn hình\n\nBước 3:\nBấm "Chụp ảnh" để chẩn đoán\n\n\n\nLưu ý:\nỨng dụng chỉ hoạt động tốt với làn da bị mụn, còn hạn chế khi nhầm lẫn với tóc, chân tóc (mụn đầu đen).</string>
+    <string name="next">Next</string>
+    <string name="guide">User manual</string>
+    <string name="guide_take">Adjust your face in frame</string>
+    <string name="understand">Understood</string>
+    <string name="copyright">Copyright ©2021 SUN Studio</string>
+    <string name="devby">Develop by Team DevGo\nBTEC FPT HCM</string>
+    <string name="no_face">Faces cannot be detected!\nPlease try again!</string>
+    <string name="wait_dia">Diagnosing…Please wait!</string>
+    <string name="wait_res">Loading results…Please wait!</string>
+    <string name="diagnose">Diagnose</string>
+    <!--cac loai mun-->
+    <string name="muncam_banhon">Sebum acne/Clog pore</string>
+    <string name="mundauden">Blackhead</string>
+    <string name="mundautrang">Whiteheads</string>
+    <string name="mundinhrau">Papule</string>
+    <string name="munmu">Pustule</string>
+    <string name="munnotnang">Cystic acne nodules</string>
+    <string name="munthit">Milia</string>
+    <string name="muntrungca">Zit/Acne</string>
+    <string name="khongxacdinh">Unknown</string>
+
+    <string name="vacoit">Few</string>
+    <string name="khanangcothem">Possibility</string>
+    <string name="thongtinungdung">About app</string>
+    <string name="kqchandoan">Diagnostic results</string>
+    <string name="cdchitiet">High possibility</string>
+    <string name="return_result">Back to the results</string>
+    <string name="chandoanmoi">New diagnosis</string>
+    <string name="newchandoan">Initializing new diagnostic…</string>
+    <string name="failloadcamera">Can\'t open Camera on your device!</string>
+    <string name="nocamera">Your device does not have a Camera, some features will not work!</string>
+
+    <!--chi tiet mun-->>
+    <string name="ct_muncam"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Sebum acne/Clog pore</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/muncam.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Puberty, hormonal changes</li>\n
+                                <li>Dead skin</li>\n
+                                <li>Excess oil</li>\n
+                                 <li>Dirty</li>\n
+                                 <li>Too much washing or exfoliating</li>\n
+                                 <li>Using the wrong beauty products</li>\n
+                                </ul>\n
+                                <hr>\n
+                               <h2>Recovery</h2>\n
+                                 <ol style=\"line-height: 1.6;\">\n
+                                 <li>Use a facial cleanser that cleans pores</li>\n
+                                 <li>Use a clay mask</li>\n
+                                 <li>Exfoliate</li>\n
+                                 <li>Review the ingredient lists of skincare and makeup products</li>\n
+                                 <li>Clean beauty tools regularly</li>\n
+                                 <li>Wash your face with a face brush and a face wash</li>\n
+                                 <li>Use a nose patch</li>\n
+                                 <li>Push out sebum fibers with facial steaming</li>\t\n
+                                </ol>]]></string>
+    <string name="ct_mundauden"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Blackhead</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dauden.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\"><li>Skin is an oily skin type, because the \n
+                                developed sebaceous glands secrete \n
+                                lots of oil.</li>\n
+                                <li>Not drinking enough water</li>\n
+                                <li>Hair follicles are clogged with sebum \n
+                                or excess oil has not been cleaned.</li>\n
+                                <li>Using unknown cosmetics, \n
+                                do not remove makeup thoroughly after use. \n
+                                It can clog the holes in your skin\'s pores. \n
+                                <li>Unscientific lifestyle: hormonal imbalance due to stress, \n
+                                busyness, irregular eating and sleeping, photo \n
+                                effect of the menstrual cycle; \n
+                                you sweat a lot, the environment has high humidity \n
+                                and no one pays attention to careful skin hygiene,… </li>\n
+                                <li>Diet is not suitable \n
+                                case: frequent use of \n
+                                greasy food, spicy food \n
+                                hot or soft drinks,
+                                coffee, beer, wine,…</li></ul><hr>
+                                <h2>Recovery</h2>
+                                <ol style=\"line-height: 1.6;\">
+                                <li>Wash your face with a face brush</li>\n
+                                 <li>Cleanse every day</li>\n
+                                 <li>Always moisturize your skin</li>\n
+                                 <li>Drink a lot of water</li>\n
+                                 <li>Apply some skin care tips at home with nature and western medicine: eggs,…</li></ol><hr>]]></string>
+    <string name="ct_mundautrang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Whiteheads</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dautrang.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               \t<li>Dead cells on the skin are left for a long time, not removed</li>\n
+                                 \t<li>A lot of oil on the face</li>\n
+                                 \t<li>Dirty</li>\n
+                                 \t<li>Hormonal changes in the body</li>\n
+                                 \t<li>The use of certain drugs that increase hormones </li>\n
+                                 \t<li>Clean, careless skin</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               \t<li>Combining cleanser and ointment to eliminate this condition</li>\n
+                                 \t<li>Using products that contain benzoyl peroxide will help reduce the amount of oil in your pores. Salicylic acid will break down these whiteheads quickly</li>\n
+                                 \t<li>Exfoliate</li>\n
+                                 \t<li>Choose oil-free body lotions</li>\n
+                                 \t<li>Bathe and wash your hair regularly. Besides, it is necessary to take care of the skin on a daily basis and be very careful.</li>\n</ol>]]></string>
+    <string name="ct_mundinhrau"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Papule</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/dinhrau.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+\t<li>Due to infected skin: it may be during shaving, lip tattooing, squeezing acne, … accidentally contacting dirty instruments that cause infection (anaerobic bacteria, streptococci, staphylococcus). bridge,…) at an open wound</li>\n                                </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               \t<li>Acne in the red and swollen stage: at this stage, you use iodine tincture with a concentration of 1-3% on the swollen wound, it should be repeated 3-4 times a day. Besides, use more special creams to prevent and reduce the growth of beard acne</li>\n
+                                \t<li>Acne in the festering stage: if the acne is small and light, you leave it on until the acne is ripe and it will burst on its own. Then use medical cotton and clean tools to clean the pus and nailheads out. Do not arbitrarily squeeze pimples with dirty hands because it can cause mouth twitching in areas with many nerves such as around the mouth and nose.</li>\n
+                                \t<li>Acne in the stage of scarring: at this time, the acne has been removed but still leaves bad scars on the face. To regain the aesthetics of your skin, you can use cosmetics to treat bruises.</li>\n</ol>]]></string>
+    <string name="ct_munmu"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Pustule</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munmu.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                    <li>The appearance of acne, causing stiffness and pain.</li>\n
+                                 <li>Irrational diet, environmental impact</li>\n
+                                 <li>Hormonal changes, stress, stress</li>\n
+                                 <li>Using stimulants, not cleaning the face thoroughly</li>\n
+                                 <li>The body secretes a lot of sebum, leading to clogging of pores and gradually forming acne spots.</li>\n     \n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Use green tea leaves</li>\n
+                                 <li>Use garlic.</li>\n
+                                 <li>Use lemon.</li>\n
+                                 <li>Use honey</li>\n
+                                 <li>Use aloe vera</li>\n
+                                 <li>Limit sweets</li>\n
+                                 <li>Limit fast food, processed food</li>\n
+                                 <li>Avoid eating allergenic foods</li>\n
+                                </ol>]]></string>
+    <string name="ct_munnotnang"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Cystic acne nodules</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munboc.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               <li>Inflammation of the hair follicle is broken, the infection spreads deep into the dermis of the skin.</li>\n
+                                 <li>Hormonal changes from within the body</li>\n
+                                 <li>Abusing cosmetics, using the wrong way and not removing makeup thoroughly after applying makeup is also a cause of clogged pores.</li>\n
+                                 <li>The habit of squeezing pimples at home and everywhere </li>\n
+                                 <li>The skin is contaminated with corticosteroids, an ingredient that can be found in some poor quality cosmetics or acne medications.</li>\n
+                                 <li>Irregular diet</li>\n
+                                 <li>Contaminated environment</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Go to dermatology facilities to get advice from a specialist</li>\n
+                                 <li>Using antibiotics in combination with suitable acne preparations such as: retinol-containing cleansers, special acne creams, ..</li>\n </ol>]]></string>
+    <string name="ct_munthit"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Milia</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/munthit.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                               <li>Disorder of sebum secretion of sweat glands.</li>\n
+                                 <li>Clog pores</li>\n
+                                 <li>Oily skin, sweat a lot.</li>\n
+                                 <li>Ultraviolet rays, electromagnetic waves</li>\n
+                                 <li>Irrational nutrition: Loading a lot of greasy food, fast food, hot spicy food,…</li>\n
+                                 <li>Stress, stress, lack of sleep</li>\n
+                                 <li>Aging skin, poor resistance</li>\n
+                                </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+                               <li>Apply cream for acne </li>\n
+                                 <li>Removal of milia (should go to a dermatology)</li>\n
+                                 <li>Invasive treatment</li>\n
+                                </ol>]]></string>
+    <string name="ct_muntrungca"><![CDATA[<center><div class="vienden"><div class="hopchunhat">Zit/Acne</div>\n
+                                <img src=\"https://raw.githubusercontent.com/nhannt201/facedia_raw/main/trungca.png\" width=\"200px\" height=\"100px\"/>\n
+                                <br><p>(Artwork)</p></center> <hr>\n
+                                <h2>Cause</h2>\n
+                                <ul style=\"line-height: 1.6;\">\n
+                                <li>Excess oil production, clogging hair follicles</li>\n
+                                 <li>The hair follicle is clogged with dead skin cells and oil</li>\n
+                                 <li>Bacteria cause inflammation of skin lesions</li>\n
+                                 <li>Overactivity of androgens, increased sebum production more than the skin needs
+                                 <li>Smoking - can contribute to acne in older adults.</li>\n </ul>\n
+                                <hr>\n
+                                <h2>Recovery</h2>\n
+                                <ol style=\"line-height: 1.6;\">\n
+<li>Go to a consulting dermatology facility to apply medication or other measures</li>\n                                </ol>]]></string>
+    <string name="about_app_web"><![CDATA[ <p>FaceDia - Diagnose acne skin</p><p>The application helps diagnose, analyze and identify types of acne on acne skin and propose solutions to users.</p>\n
+                                  <hr>
+                                 <h2>Security & Privacy</h2>
+                                 <div class="candeuzz">We put user privacy first. Your photos will be encrypted and sent anonymously to the server for analysis, the data is retained to improve product quality. Your information is confidential and used only for the purpose of improving diagnostic data. Finally, SUN Studio would like to thank you for installing and using the FaceDia application!</div>
+                                 <hr>\n
+                               <h2>Author</h2>\n
+                                 <p>Developed and built by <b>Nguyễn Trung Nhẫn</b></p>\n
+                                  <hr>\n
+                               <h4>Published by SUN Studio on CH Play</h4></div>
+                                <button onClick=\"nextTo(8)\" class=\"bacbb\">Back to the results</button></div>"]]></string>
+    <string name="ttungdung">Application Information</string>
+    <string name="empty_cs_img">You have not selected any photos yet!</string>
+    <string name="loithuvien">An error occurred selecting a photo from the gallery!</string>
+    <string name="spanear">Spa Around Here</string>
+    <string name="lbnotsuppotavt">The photo you have just selected/taken cannot be displayed. Your Android version does not support this library!</string>
+    <string name="lb_err_rq">The server may be busy or under maintenance. Please try again later!</string>
+    <string name="lb_err_xoaycamera">An error occurred, your request to rotate the camera cannot be fulfilled!</string>
+    <!--New feature -  Check Acne-->
+    <string name="lb_have_acne">Have Acne</string>
+    <string name="lb_checkhave_acne">The diagnostic results show that you have acne on your face. Scroll down below to see detailed diagnostics.</string>
+    <string name="lb_no_acne">No Acne</string>
+    <string name="lb_checkno_acne">The diagnostic results show that you do not have acne. However, you can still refer to the results below.</string>
+    <string name="lb_ana_details">Detailed diagnosis</string>
+    <string name="lb_view_details">Tip: Click (?) for details</string>
+    <string name="lb_wait_checkacne">Diagnosing acne…</string>
+    <string name="lb_back_exit">Press back again to exit</string>
+
+    <string name="lb_rate_app">Rate app</string>
+    <string name="lb_only_ref">Note: Diagnostic results are for reference only.</string>
+
+    <string name="cannotcheckface">Continue diagnosis, skip facial recognition</string>
+    <string name="minversiontopaht">You need to be on Android 8.0 Oreo or later to use this feature!</string>
+
+    <string name="lb_image_not_brightness">The photo is not bright enough!</string>
+    <string name="lb_image_brightness">The photo is too bright!</string>
+    <string name="msg_image_not_brightness">The photo is not bright enough. Please choose a well-lit place and try again!</string>
+    <string name="msg_image_brightness">The photo is too bright. Please choose a place with sufficient light and try again!</string>
+</resources>
